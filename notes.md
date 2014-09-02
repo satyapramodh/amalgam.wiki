@@ -1,0 +1,1 @@
+pg_restore -U db_user -n public -c -1 -d db_name 123.dump
