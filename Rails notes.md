@@ -1,0 +1,11 @@
+Rails bundle issues:
+For mysql2 gem error
+sudo apt-get install libmysql-ruby libmysqlclient-dev
+sudo apt-get install libmysqlclient-dev
+
+For Curb error
+sudo apt-get install libcurl4-openssl-dev
+
+
+For PG restore
+pg_restore -U db_user -n public -c -1 -d db_name 123.dump
