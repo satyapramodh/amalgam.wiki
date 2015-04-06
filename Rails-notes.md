@@ -9,3 +9,6 @@ sudo apt-get install libcurl4-openssl-dev
 
 For PG restore
 pg_restore -U db_user -n public -c -1 -d db_name 123.dump
+
+devise
+Devise.token_generator.digest(User, :confirmation_token, encrypted_token) = decrypted token
