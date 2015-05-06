@@ -12,3 +12,6 @@ pg_restore -U db_user -n public -c -1 -d db_name 123.dump
 
 devise
 Devise.token_generator.digest(User, :confirmation_token, encrypted_token) = decrypted token
+
+Design Patterns in Ruby: Observer, Singleton
+http://www.sitepoint.com/design-patterns-in-ruby-observer-singleton/
