@@ -14,13 +14,13 @@ devise
 Devise.token_generator.digest(User, :confirmation_token, encrypted_token) = decrypted token
 
 
-<b>Nice articles</b>
-Design Patterns in Ruby: Observer, Singleton
+<b>Nice articles</b> <br>
+Design Patterns in Ruby: Observer, Singleton <br>
 http://www.sitepoint.com/design-patterns-in-ruby-observer-singleton/
-
-Does ruby have real multi threading
+<br>
+Does ruby have real multi threading <br>
 http://stackoverflow.com/a/57802/1124639
-
-GIL - Global Interpreter Lock
-http://www.jstorimer.com/blogs/workingwithcode/8085491-nobody-understands-the-gil
+<br>
+GIL - Global Interpreter Lock <br>
+http://www.jstorimer.com/blogs/workingwithcode/8085491-nobody-understands-the-gil <br>
 http://www.jstorimer.com/blogs/workingwithcode/8100871-nobody-understands-the-gil-part-2-implementation
