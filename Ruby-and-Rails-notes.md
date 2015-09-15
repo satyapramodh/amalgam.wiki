@@ -24,3 +24,8 @@ http://stackoverflow.com/a/57802/1124639
 GIL - Global Interpreter Lock <br>
 http://www.jstorimer.com/blogs/workingwithcode/8085491-nobody-understands-the-gil <br>
 http://www.jstorimer.com/blogs/workingwithcode/8100871-nobody-understands-the-gil-part-2-implementation
+
+<br><br>
+<b>Sitemap</b>
+http://status203.me/2015/04/11/rails-sitemap-heroku-aws/ <br>
+https://github.com/kjvarga/sitemap_generator <br>
