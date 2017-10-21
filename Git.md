@@ -1,0 +1,8 @@
+alias gs='git status'
+alias glog='git log'
+alias gb='git branch'
+alias gf='git fetch'
+alias gpo='git push origin'
+alias gpom='git push origin master'
+alias gprom='git pull -r origin master'
+alias gcm='git checkout master'
