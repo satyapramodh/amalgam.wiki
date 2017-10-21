@@ -1,4 +1,7 @@
 alias gs='git status' <br>
+alias gap='git add -p' <br>
+alias gal='git add .' <br>
+alias gall='git add . --all' <br>
 alias glog='git log' <br>
 alias gb='git branch' <br>
 alias gf='git fetch' <br>
